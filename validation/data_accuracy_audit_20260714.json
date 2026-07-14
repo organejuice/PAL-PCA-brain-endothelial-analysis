@@ -1,0 +1,498 @@
+{
+  "source_scope": "current-results no_bias_pipeline rerun snapshot",
+  "checks": 70,
+  "passes": 70,
+  "failures": 0,
+  "findings": [
+    {
+      "item": "Retained target rows",
+      "status": "PASS",
+      "observed": "357",
+      "expected": "357",
+      "severity": "critical"
+    },
+    {
+      "item": "Unique target genes",
+      "status": "PASS",
+      "observed": "178",
+      "expected": "178",
+      "severity": "critical"
+    },
+    {
+      "item": "PAL retained rows",
+      "status": "PASS",
+      "observed": "178",
+      "expected": "178",
+      "severity": "critical"
+    },
+    {
+      "item": "PAL unique genes",
+      "status": "PASS",
+      "observed": "128",
+      "expected": "128",
+      "severity": "critical"
+    },
+    {
+      "item": "PCA retained rows",
+      "status": "PASS",
+      "observed": "179",
+      "expected": "179",
+      "severity": "critical"
+    },
+    {
+      "item": "PCA unique genes",
+      "status": "PASS",
+      "observed": "123",
+      "expected": "123",
+      "severity": "critical"
+    },
+    {
+      "item": "Experimental-evidence rows",
+      "status": "PASS",
+      "observed": "12",
+      "expected": "12",
+      "severity": "critical"
+    },
+    {
+      "item": "Prediction-only rows",
+      "status": "PASS",
+      "observed": "345",
+      "expected": "345",
+      "severity": "critical"
+    },
+    {
+      "item": "Accepted disease source rows",
+      "status": "PASS",
+      "observed": "4385",
+      "expected": "4385",
+      "severity": "critical"
+    },
+    {
+      "item": "Disease-context genes",
+      "status": "PASS",
+      "observed": "3505",
+      "expected": "3505",
+      "severity": "critical"
+    },
+    {
+      "item": "Disease intersection genes",
+      "status": "PASS",
+      "observed": "73",
+      "expected": "73",
+      "severity": "critical"
+    },
+    {
+      "item": "Brain-vascular genes",
+      "status": "PASS",
+      "observed": "35",
+      "expected": "35",
+      "severity": "critical"
+    },
+    {
+      "item": "Brain-vascular rows",
+      "status": "PASS",
+      "observed": "36",
+      "expected": "36",
+      "severity": "critical"
+    },
+    {
+      "item": "Exact layer partition (disease/shared/brain/neither)",
+      "status": "PASS",
+      "observed": "(52, 21, 14, 91)",
+      "expected": "(52, 21, 14, 91)",
+      "severity": "critical"
+    },
+    {
+      "item": "Cell-context row counts",
+      "status": "PASS",
+      "observed": "{'brain_endothelial': 32, 'brain_endothelial_capillary': 2, 'brain_endothelial_venous': 1, 'brain_pericyte': 1}",
+      "expected": "{'brain_endothelial': 32, 'brain_endothelial_capillary': 2, 'brain_endothelial_venous': 1, 'brain_pericyte': 1}",
+      "severity": "critical"
+    },
+    {
+      "item": "Enabled omics target sets",
+      "status": "PASS",
+      "observed": "9",
+      "expected": "9",
+      "severity": "critical"
+    },
+    {
+      "item": "disease_layer__disease_phenotype_string nodes",
+      "status": "PASS",
+      "observed": "73",
+      "expected": "73",
+      "severity": "critical"
+    },
+    {
+      "item": "disease_layer__disease_phenotype_string connected nodes",
+      "status": "PASS",
+      "observed": "62",
+      "expected": "62",
+      "severity": "critical"
+    },
+    {
+      "item": "disease_layer__disease_phenotype_string edges",
+      "status": "PASS",
+      "observed": "107",
+      "expected": "107",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer__brain_endothelial_string nodes",
+      "status": "PASS",
+      "observed": "32",
+      "expected": "32",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer__brain_endothelial_string connected nodes",
+      "status": "PASS",
+      "observed": "21",
+      "expected": "21",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer__brain_endothelial_string edges",
+      "status": "PASS",
+      "observed": "19",
+      "expected": "19",
+      "severity": "critical"
+    },
+    {
+      "item": "Formal enrichment retained terms",
+      "status": "PASS",
+      "observed": "952",
+      "expected": "952",
+      "severity": "critical"
+    },
+    {
+      "item": "Formal enrichment PPI/WGCNA split",
+      "status": "PASS",
+      "observed": "(940, 12)",
+      "expected": "(940, 12)",
+      "severity": "critical"
+    },
+    {
+      "item": "Successful enrichment lists",
+      "status": "PASS",
+      "observed": "5",
+      "expected": "5",
+      "severity": "critical"
+    },
+    {
+      "item": "Enrichment filters in retained data",
+      "status": "PASS",
+      "observed": "max FDR=0.0499673; min hits=3; term size=11-499",
+      "expected": "FDR<=0.05; hits>=3; term size 10-500",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer_brain_endothelial__AX001",
+      "status": "PASS",
+      "observed": "(15, 13, 2.693928555096733e-09, 130.5102)",
+      "expected": "(15, 13, 2.693929e-09, 130.5102)",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer_brain_endothelial__AX002",
+      "status": "PASS",
+      "observed": "(14, 12, 1.5951328159015608e-06, 83.8114)",
+      "expected": "(14, 12, 1.595133e-06, 83.8114)",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer_brain_endothelial__AX003",
+      "status": "PASS",
+      "observed": "(9, 11, 0.0019742253970452, 32.2091)",
+      "expected": "(9, 11, 0.001974225, 32.2091)",
+      "severity": "critical"
+    },
+    {
+      "item": "cell_layer_brain_endothelial__AX004",
+      "status": "PASS",
+      "observed": "(1, 4, 0.0298337255320688, 3.5416)",
+      "expected": "(1, 4, 0.02983373, 3.5416)",
+      "severity": "critical"
+    },
+    {
+      "item": "Consolidated disease PI3K-family term records",
+      "status": "PASS",
+      "observed": "184",
+      "expected": "184",
+      "severity": "critical"
+    },
+    {
+      "item": "Consolidated disease PI3K-family unique genes",
+      "status": "PASS",
+      "observed": "28",
+      "expected": "28",
+      "severity": "critical"
+    },
+    {
+      "item": "Consolidated disease PI3K-family strength",
+      "status": "PASS",
+      "observed": "359.2412",
+      "expected": "359.2412",
+      "severity": "critical"
+    },
+    {
+      "item": "Disease top-10 order",
+      "status": "PASS",
+      "observed": "['ESR1', 'IGF1R', 'EP300', 'CDK2', 'PTGS2', 'PIK3CD', 'GSK3B', 'ADRB2', 'ADRA2C', 'EGFR']",
+      "expected": "manuscript order",
+      "severity": "critical"
+    },
+    {
+      "item": "Brain-endothelial top-10 order",
+      "status": "PASS",
+      "observed": "['GSK3B', 'EP300', 'PTGS2', 'ACHE', 'MMP9', 'IGF1R', 'DYRK1A', 'ADRB2', 'PIK3CD', 'ADRB1']",
+      "expected": "manuscript/Figure 3 order",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 multi_evidence_rank_score",
+      "status": "PASS",
+      "observed": "max delta=0",
+      "expected": "<=5e-05",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 best_omics_abs_log2FC",
+      "status": "PASS",
+      "observed": "max delta=4.93e-05",
+      "expected": "<=5e-05",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 best_omics_padj",
+      "status": "PASS",
+      "observed": "max delta=1.56e-06",
+      "expected": "<=5e-06",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 ppi_degree",
+      "status": "PASS",
+      "observed": "max delta=0",
+      "expected": "<=0",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 best_abs_kME",
+      "status": "PASS",
+      "observed": "max delta=4.5e-05",
+      "expected": "<=5e-05",
+      "severity": "critical"
+    },
+    {
+      "item": "Figure 3 pathway_formal_hit_count",
+      "status": "PASS",
+      "observed": "max delta=0",
+      "expected": "<=0",
+      "severity": "critical"
+    },
+    {
+      "item": "BMEC PCA samples",
+      "status": "PASS",
+      "observed": "12",
+      "expected": "12",
+      "severity": "critical"
+    },
+    {
+      "item": "BMEC PCA explained variance",
+      "status": "PASS",
+      "observed": "(19.188280301874762, 14.64886079777433)",
+      "expected": "(19.1883, 14.6489)",
+      "severity": "critical"
+    },
+    {
+      "item": "WGCNA M001 statistics",
+      "status": "PASS",
+      "observed": "(np.int64(476), np.float64(0.990971410192967), np.float64(4.6537580638625103e-10), np.float64(1.90804080618363e-08))",
+      "expected": "476; .990971; 4.653758e-10; 1.908041e-8",
+      "severity": "critical"
+    },
+    {
+      "item": "Directional signature statistics",
+      "status": "PASS",
+      "observed": "(np.int64(11), np.int64(12), np.float64(-0.0274571886014147), np.float64(0.4100641775822812), np.float64(0.5247057272784117))",
+      "expected": "11,12,-.0274572,.410064,.524706",
+      "severity": "critical"
+    },
+    {
+      "item": "PROGENy PI3K statistics",
+      "status": "PASS",
+      "observed": "(np.float64(-0.643145357795578), np.float64(0.74803342961435), np.float64(0.805574462661608))",
+      "expected": "-.643145,.748033,.805574",
+      "severity": "critical"
+    },
+    {
+      "item": "No PROGENy pathway FDR-significant",
+      "status": "PASS",
+      "observed": "minimum FDR=0.283073; statuses={'not_significant': 54, 'nominal_active': 2}",
+      "expected": "all FDR > 0.05",
+      "severity": "critical"
+    },
+    {
+      "item": "No independent replication tier",
+      "status": "PASS",
+      "observed": "{'not_independent_single_source'}",
+      "expected": "{'not_independent_single_source'}",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S1_TargetEvidence exact source mirror",
+      "status": "PASS",
+      "observed": "357 data rows, 15 columns",
+      "expected": "357 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S2_DiseaseContext exact source mirror",
+      "status": "PASS",
+      "observed": "3505 data rows, 16 columns",
+      "expected": "3505 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S3_OmicsRegistry exact source mirror",
+      "status": "PASS",
+      "observed": "17 data rows, 22 columns",
+      "expected": "17 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S4_DiseaseIntersect exact source mirror",
+      "status": "PASS",
+      "observed": "73 data rows, 11 columns",
+      "expected": "73 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S5_CellIntersect exact source mirror",
+      "status": "PASS",
+      "observed": "36 data rows, 19 columns",
+      "expected": "36 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S6_NetworkEvidence exact source mirror",
+      "status": "PASS",
+      "observed": "36 data rows, 53 columns",
+      "expected": "36 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S7_Enrichment exact source mirror",
+      "status": "PASS",
+      "observed": "952 data rows, 33 columns",
+      "expected": "952 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Workbook S8_Ranking exact source mirror",
+      "status": "PASS",
+      "observed": "109 data rows, 63 columns",
+      "expected": "109 rows; exact cell values",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 357 retained compound-target rows",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 3,505 genes",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: Seventy-three genes",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 35 genes",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: r = 0.991",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 1.91 × 10−8",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 952 priority terms",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 940 were derived",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 12 from contextual WGCNA",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: 11 Alzheimer disease and 12 control",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: delta −0.643",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript statement present: FDR = 0.806",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "critical"
+    },
+    {
+      "item": "Manuscript enrichment inequality",
+      "status": "PASS",
+      "observed": "FDR ≤ present=True; FDR < present=False",
+      "expected": "use ≤ consistently",
+      "severity": "major"
+    },
+    {
+      "item": "Manuscript enrichment list-size eligibility",
+      "status": "PASS",
+      "observed": "True",
+      "expected": "True",
+      "severity": "major"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "query_id": "aging_bbb_brain_multiomics",
+  "species_policy": "human_gene_symbol_or_uppercased_mouse_ortholog_symbol",
+  "default_padj_threshold": 0.05,
+  "default_abs_log2fc_threshold": 0.25,
+  "formal_confidence_levels": [
+    "high_confidence",
+    "medium_confidence"
+  ],
+  "confidence_rules": {
+    "high_confidence": ">=2 enabled public omics target sets, or >=2 omics layers, support the gene",
+    "medium_confidence": "one direct BBB/BMEC/NVU public omics target set supports the gene",
+    "exploratory": "only proxy or stress-context omics support"
+  },
+  "structure_layer_policy": {
+    "allowed_structure_layers": [
+      "whole_brain",
+      "brain_microvessel_BBB",
+      "glymphatic_system",
+      "brain_microvessel_BBB_or_NVU",
+      "whole_brain_or_BBB_context"
+    ],
+    "search_term_expansion": {
+      "whole_brain": [
+        "whole brain",
+        "brain-wide",
+        "bulk brain",
+        "mouse brain aging",
+        "human brain aging"
+      ],
+      "glymphatic_system": [
+        "glymphatic system",
+        "perivascular CSF-ISF exchange",
+        "AQP4 perivascular polarization",
+        "astrocyte endfeet",
+        "meningeal lymphatic drainage"
+      ]
+    },
+    "forbidden_overexpansion_terms": [
+      "generic CSF-only biomarker",
+      "generic astrocyte-only transcriptome without perivascular or AQP4 context",
+      "peripheral lymphatic tissue",
+      "blood-only or plasma-only omics",
+      "non-brain endothelial source"
+    ],
+    "enabled_dataset_source_match": "Each enabled registry row must provide source_match_terms that match the accession/context/source label and must not match excluded_query_terms."
+  },
+  "method_references": [
+    {
+      "method": "glymphatic aging scope definition",
+      "title": "The Glymphatic System and Waste Clearance with Brain Aging: A Review",
+      "doi": "10.1159/000490349"
+    },
+    {
+      "method": "glymphatic AQP4/AD scope definition",
+      "title": "Association of Perivascular Localization of Aquaporin-4 With Cognition and Alzheimer Disease in Aging Brains",
+      "doi": "10.1001/jamaneurol.2016.4370"
+    },
+    {
+      "method": "limma differential expression",
+      "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+      "doi": "10.1093/nar/gkv007"
+    },
+    {
+      "method": "DESeq2 differential expression",
+      "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "doi": "10.1186/s13059-014-0550-8"
+    },
+    {
+      "method": "single-cell integration",
+      "title": "Integrated analysis of multimodal single-cell data",
+      "doi": "10.1016/j.cell.2021.04.048"
+    },
+    {
+      "method": "MOFA+ multi-omics factor analysis",
+      "title": "MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data",
+      "doi": "10.1186/s13059-020-02015-1"
+    },
+    {
+      "method": "DIABLO supervised multi-omics integration",
+      "title": "DIABLO: an integrative approach for identifying key molecular drivers from multi-omics assays",
+      "doi": "10.1093/bioinformatics/bty1054"
+    }
+  ]
+}

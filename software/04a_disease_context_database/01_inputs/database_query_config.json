@@ -1,0 +1,51 @@
+{
+  "query_id": "aging_alzheimer_brain",
+  "species": {
+    "taxon_id": "9606",
+    "name": "Homo sapiens"
+  },
+  "disease_background": [
+    "aging"
+  ],
+  "phenotype": [
+    "Alzheimer's disease"
+  ],
+  "location": [
+    "brain"
+  ],
+  "contexts": [
+    {
+      "disease_background": "aging",
+      "phenotype": "Alzheimer's disease",
+      "location": "brain",
+      "query_terms": [
+        "aging",
+        "cellular senescence",
+        "Alzheimer disease",
+        "brain",
+        "blood-brain barrier",
+        "brain endothelial cell",
+        "neurovascular unit"
+      ]
+    }
+  ],
+  "term_expansion": {
+    "max_ontology_terms_per_query": 10,
+    "ontology_searches": [
+      "efo",
+      "mondo"
+    ],
+    "include_pairwise_combinations": false,
+    "include_triple_combinations": false
+  },
+  "retrieval": {
+    "open_targets_max_disease_hits_per_query": 10,
+    "open_targets_targets_page_size": 500,
+    "open_targets_max_target_pages": 0,
+    "open_targets_min_association_score": 0.05,
+    "gwas_catalog_page_size": 500,
+    "gwas_catalog_max_pages": 0,
+    "quickgo_max_go_terms_per_query": 50,
+    "quickgo_max_annotations_per_go_term": 200
+  }
+}

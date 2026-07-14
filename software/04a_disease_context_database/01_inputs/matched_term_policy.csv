@@ -1,0 +1,53 @@
+Database,matched_database_term_id,term_label,term_class,formal_use,rejection_reason
+GWASCatalog,EFO_0022597,aging,accepted_context,true,aging retained as requested disease background/context term
+OpenTargets,EFO_0022597,aging,accepted_context,true,aging retained as requested disease background/context term
+GWASCatalog,MONDO_0004975,Alzheimer disease,accepted_direct,true,Alzheimer disease retained as requested disease phenotype term
+GWASCatalog,MONDO_0004975; EFO_0009268,Alzheimer disease; family history of Alzheimer’s disease,accepted_direct,true,Alzheimer disease GWAS rows may include family-history co-annotation
+OpenTargets,MONDO_0004975,Alzheimer disease,accepted_direct,true,Alzheimer disease retained as requested disease phenotype term
+OpenTargets,MONDO_0100087,familial Alzheimer disease,accepted_direct,true,Alzheimer disease subtype retained as requested disease phenotype term
+OpenTargets,MONDO_0015140,early-onset autosomal dominant Alzheimer disease,accepted_direct,true,Alzheimer disease subtype retained as requested disease phenotype term
+OpenTargets,MONDO_0019303,premature aging syndrome,rejected_proxy,false,premature aging is outside the requested aging plus Alzheimer disease retrieval scope
+OpenTargets,EFO_0005422,skin aging,rejected,false,skin aging is outside brain/BBB/NVU scope
+OpenTargets,EFO_0003833,brain neoplasm,rejected,false,neoplasm is not BBB/brain vascular dysfunction phenotype
+OpenTargets,EFO_0003060,non-small cell lung carcinoma,rejected,false,lung carcinoma is outside brain/BBB/NVU scope
+OpenTargets,EFO_0001421,liver disease,rejected,false,liver disease is outside brain/BBB/NVU scope
+OpenTargets,EFO_0004268,sclerosing cholangitis,rejected,false,biliary/liver disease is outside brain/BBB/NVU scope
+OpenTargets,MONDO_0000503,lung adenocarcinoma in situ,rejected,false,lung carcinoma is outside brain/BBB/NVU scope
+OpenTargets,EFO_0006497,transitional cell papilloma,rejected,false,tumor term is outside brain/BBB/NVU scope
+OpenTargets,MONDO_0003064,inverted transitional cell papilloma,rejected,false,tumor term is outside brain/BBB/NVU scope
+OpenTargets,EFO_1000284,Granular Cell Tumor,rejected,false,tumor term is outside brain/BBB/NVU scope
+OpenTargets,MONDO_0019404,perineurioma,rejected,false,tumor term is outside brain/BBB/NVU scope
+OpenTargets,EFO_0007374,mixed connective tissue disease,rejected,false,systemic connective tissue disease is not specific BBB/brain vascular phenotype
+OpenTargets,MONDO_0002025,psychiatric disorder,rejected,false,psychiatric disorder is too broad and not BBB/brain vascular phenotype
+OpenTargets,EFO_0005774,brain disease,accepted_proxy,true,broad brain disease term retained as requested brain-context term
+OpenTargets,HP_0012443,Abnormal brain morphology,accepted_proxy,true,broad brain morphology term retained as requested brain-context term
+OpenTargets,EFO_0003764,transient ischemic attack,rejected_proxy,false,vascular proxy excluded from strict main analysis
+OpenTargets,EFO_0010059,cerebral microbleeds,rejected_proxy,false,vascular proxy excluded from strict main analysis
+OpenTargets,EFO_0003929,relapsing-remitting multiple sclerosis,rejected_proxy,false,CNS disease proxy excluded from strict main analysis
+OpenTargets,EFO_1000870,CNS demyelinating autoimmune disease,rejected_proxy,false,CNS disease proxy excluded from strict main analysis
+OpenTargets,EFO_0009139,"glut1 deficiency syndrome 1, autosomal recessive",rejected_proxy,false,GLUT1 disease proxy excluded from strict main analysis
+OpenTargets,MONDO_0011724,encephalopathy due to GLUT1 deficiency,rejected_proxy,false,GLUT1 disease proxy excluded from strict main analysis
+OpenTargets,MONDO_0012593,brain-lung-thyroid syndrome,rejected,false,syndromic term is not BBB/brain vascular dysfunction phenotype
+OpenTargets,MONDO_0013960,sinoatrial node dysfunction and deafness,rejected,false,cardiac/hearing syndrome is outside brain/BBB/NVU scope
+OpenTargets,MONDO_0002283,neuroaxonal dystrophy,rejected_proxy,false,neurodegenerative proxy excluded from strict main analysis
+QuickGO,GO:0014045,establishment of endothelial blood-brain barrier,accepted_direct,true,direct BBB/endothelial BBB biological process
+QuickGO,GO:0035633,maintenance of blood-brain barrier,accepted_direct,true,direct BBB maintenance biological process
+QuickGO,GO:0060856,establishment of blood-brain barrier,accepted_direct,true,direct BBB establishment biological process
+QuickGO,GO:0150104,transport across blood-brain barrier,accepted_direct,true,direct BBB transport biological process
+QuickGO,GO:1905603,regulation of blood-brain barrier permeability,accepted_direct,true,direct BBB permeability biological process
+QuickGO,GO:1905604,negative regulation of blood-brain barrier permeability,accepted_direct,true,direct BBB permeability biological process
+QuickGO,GO:1905605,positive regulation of blood-brain barrier permeability,accepted_direct,true,direct BBB permeability biological process
+QuickGO,GO:0090398,cellular senescence,accepted_context,true,senescence retained as requested disease background/context term
+QuickGO,GO:2000772,regulation of cellular senescence,accepted_context,true,senescence retained as requested disease background/context term
+QuickGO,GO:2000773,negative regulation of cellular senescence,accepted_context,true,senescence retained as requested disease background/context term
+QuickGO,GO:2000774,positive regulation of cellular senescence,accepted_context,true,senescence retained as requested disease background/context term
+QuickGO,GO:0042118,endothelial cell activation,accepted_proxy,true,non-BBB-specific endothelial term retained as requested endothelial context
+QuickGO,GO:0035767,endothelial cell chemotaxis,accepted_proxy,true,non-BBB-specific endothelial term retained as requested endothelial context
+QuickGO,GO:0043542,endothelial cell migration,accepted_proxy,true,non-BBB-specific endothelial term retained as requested endothelial context
+QuickGO,GO:0010232,vascular transport,rejected_proxy,false,vascular process lacks BBB specificity for strict main analysis
+QuickGO,GO:0007420,brain development,accepted_proxy,true,broad brain term retained as requested brain-context term
+QuickGO,GO:0048854,brain morphogenesis,accepted_proxy,true,broad brain term retained as requested brain-context term
+QuickGO,GO:1990403,embryonic brain development,accepted_proxy,true,broad brain term retained as requested brain-context term
+QuickGO,GO:0060448,dichotomous subdivision of terminal units involved in lung branching,rejected,false,lung branching is outside brain/BBB/NVU scope
+QuickGO,GO:0060600,dichotomous subdivision of an epithelial terminal unit,rejected,false,epithelial branching term is outside brain/BBB/NVU scope
+QuickGO,GO:0120001,apical plasma membrane urothelial plaque,rejected,false,urothelial term is outside brain/BBB/NVU scope

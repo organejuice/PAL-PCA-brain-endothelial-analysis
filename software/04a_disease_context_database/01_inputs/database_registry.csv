@@ -1,0 +1,13 @@
+database,enabled,adapter,scope,base_url,source_page,reason
+OpenTargets,true,opentargets,target_disease_association,https://api.platform.opentargets.org/api/v4/graphql,https://platform.opentargets.org/,"Integrated target-disease association platform with genetics, drugs, pathways, models, text-mining and other evidence."
+GWASCatalog,true,gwas_catalog,genetic_association,https://www.ebi.ac.uk/gwas/rest/api/v2,https://www.ebi.ac.uk/gwas/,"Curated genome-wide association evidence; useful for disease/trait mapped genes."
+QuickGO,true,quickgo,go_annotation,https://www.ebi.ac.uk/QuickGO/services,https://www.ebi.ac.uk/QuickGO/,"GO term search and human gene annotations for phenotype/location biological processes."
+EFO_OLS,true,ontology_expansion,ontology_expansion,https://www.ebi.ac.uk/ols4/api,https://www.ebi.ac.uk/ols4/,"Ontology search used to expand disease/phenotype/location terms before database retrieval."
+Reactome,false,reactome,pathway_membership,https://reactome.org/ContentService,https://reactome.org/,"Curated pathway membership; disabled until a reviewed pathway-query policy is selected."
+DisGeNET,false,external_or_auth,gene_disease_association,https://www.disgenet.org/,https://www.disgenet.org/,"Commonly used disease-gene database, but current API/download access requires licensing/authentication review."
+GeneCards,false,web_only,disease_gene_compendium,https://www.genecards.org/,https://www.genecards.org/,"Commonly used in network pharmacology; no stable public bulk API selected for reproducible scripted retrieval."
+OMIM,false,external_or_auth,mendelian_gene_phenotype,https://omim.org/,https://omim.org/,"Useful for Mendelian gene-phenotype associations, but API access requires key/licensing review."
+TTD,false,download_or_web,therapeutic_target_database,https://db.idrblab.net/ttd/,https://db.idrblab.net/ttd/,"Therapeutic target database; can be added after download/API policy is pinned."
+PharmGKB,false,api_candidate,pharmacogenomic_association,https://api.pharmgkb.org/,https://www.pharmgkb.org/,"Useful pharmacogenomic evidence; not disease-background primary source for the current run."
+DrugBank,false,licensed,drug_target_database,https://go.drugbank.com/,https://go.drugbank.com/,"Drug-target/disease database with licensing constraints; not enabled for open reproducible retrieval."
+HPO,false,ontology_only,phenotype_ontology,https://hpo.jax.org/,https://hpo.jax.org/,"Phenotype ontology useful for term expansion; disabled until HPO-specific mapping policy is added."

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.inspect.ndjson
+.Rhistory
+.RData
+.DS_Store
+Thumbs.db
+node_modules/
+qa_render/
+supplementary_qa/
+pipeline_outputs/

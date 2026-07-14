@@ -1,0 +1,7 @@
+﻿module,project,package_name,url,runtime,status,runner,runtime_available,package_available
+06a_cell_state_signature,UCell,UCell,https://github.com/carmonalab/UCell,R/Bioconductor,connected_runner_available,06_network/02_code/run_ucell_signature_validation.R,True,True
+06b_coexpression_modules,hdWGCNA,hdWGCNA,https://github.com/smorabit/hdWGCNA,R/GitHub,connected_runner_available,06_network/02_code/run_hdwgcna_validation.R,True,True
+06e_regulatory_pathway_activity,pySCENIC,pyscenic,https://github.com/aertslab/pySCENIC,Python,connected_runner_available,06_network/02_code/run_pyscenic_regulons.py,True,True
+06e_regulatory_pathway_activity,decoupleR,decoupleR,https://github.com/saezlab/decoupleR/,R/Bioconductor,connected_runner_available,06_network/02_code/run_regulatory_pathway_activity.R,True,True
+06e_regulatory_pathway_activity,decoupler,decoupler,https://github.com/saezlab/decoupler-py,Python,connected_runner_available,06_network/02_code/run_cell_state_signature_validation.py,True,True
+06e_regulatory_pathway_activity,progeny,progeny,https://github.com/saezlab/progeny,R/Bioconductor,connected_runner_available,06_network/02_code/run_regulatory_pathway_activity.R,True,True

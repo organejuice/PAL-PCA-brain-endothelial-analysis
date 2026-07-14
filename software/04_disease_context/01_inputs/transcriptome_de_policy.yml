@@ -1,0 +1,11 @@
+default_padj_threshold: 0.05
+default_abs_log2fc_threshold: 0.25
+direction_reference: model_minus_control
+bulk_count_primary_method: DESeq2
+pseudobulk_primary_method: edgeR_QL_GLM
+pseudobulk_min_samples_per_group: 3
+yang_min_cells_per_sample_celltype: 20
+padj_method: Benjamini-Hochberg FDR
+gene_symbol_case: uppercase
+duplicate_gene_default_rule: collapse counts by gene symbol before differential expression; retain one gene-level row after analysis
+qc_outputs_are_retention_criteria: false
