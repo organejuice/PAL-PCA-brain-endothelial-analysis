@@ -2,7 +2,7 @@
 
 This repository provides the code, processed supplementary data, supplementary figures, and numerical validation records for:
 
-> *Layer-separated computational prioritization identifies an IGF1R-PI3K-AKT-GSK3β hypothesis for protocatechuic aldehyde and protocatechuic acid in brain-endothelial dysfunction*
+> *Mechanism-unbiased layer separation prioritizes an endothelial IGF1R-PI3K-AKT-GSK3β axis for protocatechuic aldehyde and protocatechuic acid*
 
 ## Scope
 
