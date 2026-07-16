@@ -118,7 +118,7 @@ def add_table(title, headers, rows, widths=None):
 
 title = doc.add_paragraph(style="Title")
 title.alignment = WD_ALIGN_PARAGRAPH.CENTER
-title.add_run("Layer-separated computational prioritization identifies an IGF1R-PI3K-AKT-GSK3β hypothesis for protocatechuic aldehyde and protocatechuic acid in brain-endothelial dysfunction")
+title.add_run("Layer-separated computational pharmacology prioritizes an IGF1R–PI3K–AKT–GSK3β hypothesis for protocatechuic aldehyde and protocatechuic acid in aging-associated brain endothelial dysfunction")
 
 p = doc.add_paragraph()
 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
